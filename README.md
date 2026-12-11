@@ -3,6 +3,7 @@
 [![Build Status](https://img.shields.io/badge/build-POCO_F4_GT-brightgreen.svg)](#)
 [![License](https://img.shields.io/badge/License-BAPADAAN™-blue.svg)](https://www.gnu.org/licenses/gpl-2.0)
 [![Maintainer](https://img.shields.io/badge/Maintainer-kingD2N-orange.svg)](#)
+[![Donasi](https://img.shields.io/badge/Donasi-DANA-ff5b4a.svg)](https://kingd2n.github.io/ALL-PROJECT-D2N/donasi/)
 
 Selamat datang di repositori resmi untuk pengembangan Custom Kernel dan Custom Recovery (TWRP & OrangeFox) khusus untuk perangkat **POCO F4 GT** dengan codename **`[codename_device, misal: ingres]`**.
 

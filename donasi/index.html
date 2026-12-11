@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Donasi ROM ingres</title>
+<meta name="description" content="Dukung pengembangan ROM ingres (POCO F4 GT / Redmi K50 Gaming) lewat DANA. Nominal bebas.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Traktir developer ROM ingres">
+<meta property="og:description" content="Donasi via DANA 0857-5111-1145 a.n. DEDE NASRULLAH. Nominal bebas, bisa dari DANA, m-banking, atau e-wallet lain.">
+<meta property="og:url" content="https://kingd2n.github.io/ALL-PROJECT-D2N/donasi/">
+<meta property="og:image" content="https://kingd2n.github.io/ALL-PROJECT-D2N/donasi/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e4f54">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: hangat dan singkat, seperti catatan developer untuk pengguna ROM-nya
+   IDEA: slip dukungan yang disodorkan di akhir changelog ROM
+   PICTURE: kartu nomor DANA besar dengan tombol salin, menumpang di pita teal
+   COLOUR and TYPE: teal tua penuh, panel putih, aksen coral; Plus Jakarta Sans
+   LAYOUT: satu kolom tenang maks 640px, kartu di layar pertama, cara kirim di bawah */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1516);--ink:light-dark(#0f1a1b,#e8f2f1);--mute:light-dark(#4d5f60,#9fb3b2);--band:light-dark(#0e4f54,#06292c);--panel:light-dark(#ffffff,#122122);--line:light-dark(#d9e6e4,#26393a);--soft:light-dark(#e6f3f1,#172a2b);--acc:#ff5b4a;--acc-ink:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:640px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2,h3{text-wrap:balance;margin:0}
+button,input{font:inherit}
+.btn{min-height:44px;padding:0 18px;border:0;border-radius:12px;background:var(--acc);color:var(--acc-ink);font-weight:800;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+.btn:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.toast{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:clamp(28px,6vw,56px) 0 120px}
+.kicker{font-size:14px;opacity:.85;margin:0 0 10px}
+header h1{font-size:clamp(32px,7vw,46px);line-height:1.05;font-weight:800}
+.lead{margin:14px 0 0;font-size:17px;opacity:.92;max-width:34em}
+</style>
+<header><div class="wrap">
+  <p class="kicker">ROM ingres · POCO F4 GT / Redmi K50 Gaming</p>
+  <h1>Traktir developer ROM ingres</h1>
+  <p class="lead">Semua build ROM, kernel, dan recovery ingres dibagikan gratis. Kalau berguna untuk HP-mu, dukung pengembangannya lewat DANA. Nominal bebas.</p>
+</div></header>
+
+<style>
+.card{margin-top:-92px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 18px 40px -18px rgba(6,41,44,.45)}
+.lab{font-size:14px;color:var(--mute);margin:0}
+.num{font-size:clamp(30px,8.5vw,44px);line-height:1.1;font-weight:800;letter-spacing:.02em;margin:8px 0 4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.num.empty{color:var(--mute);font-size:22px;white-space:normal}
+.who{margin:0 0 18px;color:var(--mute)}
+</style>
+<main class="wrap">
+<section class="card" aria-labelledby="lab">
+  <p class="lab" id="lab">Nomor DANA tujuan</p>
+  <p class="num" id="num">0857-5111-1145</p>
+  <p class="who" id="who">a.n. DEDE NASRULLAH</p>
+  <div class="row"><button class="btn" id="cp" type="button">Salin nomor</button><span class="toast" id="t1" role="status"></span></div>
+</section>
+
+
+<style>
+.how{padding:36px 0 8px}
+.how>p{margin:6px 0 0;color:var(--mute)}
+.how h2{font-size:24px;line-height:1.2}
+.step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:20px 0;border-top:1px solid var(--line);margin-top:16px}
+.dot{width:40px;height:40px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800}
+.step h3{font-size:17px;line-height:1.3;margin:6px 0 4px}
+.step p{margin:0;color:var(--mute)}
+.va{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.va li{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;justify-content:space-between;padding:10px 12px;border-radius:12px;background:var(--soft)}
+.va .bank{font-weight:800;width:4.6em}
+.va code{flex:1;font:700 16px/1.3 "Plus Jakarta Sans",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.va .btn{padding:0 14px;font-size:14px}
+.warn{margin:12px 0 0;font-size:14px;color:var(--ink)}
+</style>
+<section class="how" aria-labelledby="h2">
+  <h2 id="h2">Cara kirim dukungan</h2>
+  <p>Pilih yang paling mudah buatmu.</p>
+
+  <div class="step"><div class="dot">1</div><div>
+    <h3>Dari aplikasi DANA</h3>
+    <p>Buka DANA, pilih Kirim, kirim ke nomor HP, tempel nomor di atas, lalu isi nominal.</p>
+  </div></div>
+
+  <div class="step"><div class="dot">2</div><div>
+    <h3>Dari m-banking atau ATM</h3>
+    <p>Pakai menu transfer ke virtual account dengan nomor berikut:</p>
+    <ul class="va" id="va"><li><span class="bank">BCA</span><code>3901 0857 5111 1145</code></li><li><span class="bank">BRI</span><code>8881 0085 7511 1114 5</code></li><li><span class="bank">Mandiri</span><code>8950 8085 7511 1114 5</code></li></ul>
+    <p class="warn"><b>Sebelum konfirmasi,</b> pastikan nama penerima yang muncul sama dengan nama di atas. Bank lain: cari menu top up DANA atau dompet digital di aplikasi bankmu, lalu masukkan nomor HP di atas.</p>
+  </div></div>
+
+  <div class="step"><div class="dot">3</div><div>
+    <h3>Dari e-wallet lain</h3>
+    <p>Gunakan menu transfer atau top up ke DANA di aplikasi e-wallet-mu bila tersedia, lalu masukkan nomor di atas.</p>
+  </div></div>
+</section>
+</main>
+
+<style>
+footer{margin-top:28px;background:var(--band);color:#fff;padding:28px 0 36px}
+footer p{margin:0}
+footer a{color:#fff;font-weight:800}
+.small{font-size:14px;color:#cfe5e3;margin-top:8px!important}
+</style>
+<footer><div class="wrap">
+  <p><b>Terima kasih!</b> Setiap dukungan sangat berarti untuk pengembangan ROM ingres berikutnya.</p>
+  <p class="small">Nomor virtual account = kode bank + nomor HP DANA.</p>
+  <p style="margin-top:12px"><a href="https://github.com/kingD2N">github.com/kingD2N</a></p>
+</div></footer>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const OWNER = {n: "085751111145", name: "DEDE NASRULLAH"};
+const VA = [["BCA","3901"],["BRI","88810"],["Mandiri","89508"]];
+const fmt = n => n.replace(/^(\d{4})(\d{4})(\d+)$/, "$1-$2-$3");
+const grp = v => v.replace(/(\d{4})(?=\d)/g, "$1 ");
+
+$("num").textContent = fmt(OWNER.n);
+$("who").textContent = "a.n. " + OWNER.name;
+$("va").innerHTML = VA.map(([b, c]) => {
+  const v = c + OWNER.n;
+  return `<li><span class="bank">${b}</span><code>${grp(v)}</code><button class="btn ghost" type="button" data-v="${v}">Salin</button></li>`;
+}).join("");
+
+async function copy(text, out, btn) {
+  try {
+    await navigator.clipboard.writeText(text);
+    if (btn) { const o = btn.textContent; btn.textContent = "Tersalin"; setTimeout(() => btn.textContent = o, 2000); }
+    else out.textContent = "Tersalin";
+  } catch (e) {
+    if (out) out.textContent = "Salin manual: " + text;
+    else if (btn) btn.textContent = "Salin manual";
+  }
+  if (out) setTimeout(() => out.textContent = "", 3000);
+}
+
+$("cp").addEventListener("click", () => copy(OWNER.n, $("t1")));
+$("va").addEventListener("click", e => {
+  const b = e.target.closest("button[data-v]");
+  if (b) copy(b.dataset.v, null, b);
+});
+}
+</script>
+</body>
+</html>
